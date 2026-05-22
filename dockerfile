@@ -15,7 +15,7 @@ RUN npm install --no-audit --no-fund
 # Generar cliente de Prisma
 RUN npx prisma generate
 
-# Copiar el resto del código
+# Copiar el resto del códig
 COPY . .
 
 # Exponer puerto
