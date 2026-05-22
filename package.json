@@ -5,7 +5,9 @@
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "seed:roles": "node scripts/seedRoles.js"
+    "seed:roles": "node scripts/seedRoles.js",
+     "start": "node server.js",
+      "build": "tsc"
   },
   "keywords": [],
   "author": "",
@@ -14,15 +16,21 @@
   "dependencies": {
     "@prisma/adapter-pg": "^7.7.0",
     "@prisma/client": "^7.8.0",
+    "@types/node": "^25.9.1",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.2",
-    "nodemailer": "^6.10.1"
+    "nodemailer": "^6.10.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+    
   },
   "devDependencies": {
     "@types/pg": "^8.20.0",
     "prisma": "^7.8.0"
   }
+  
+  
 }
